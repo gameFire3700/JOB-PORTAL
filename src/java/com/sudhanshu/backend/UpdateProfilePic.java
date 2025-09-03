@@ -41,7 +41,7 @@ public class UpdateProfilePic extends HttpServlet
               FileItem item=items.get(0);
               String file_path=item.getName();
               File file=new File(file_path);
-              file_name=file.getName();
+              file_name=file.getName();  
               
               File f1=new File(PathDetails.POFILE_PIC_PATH+file_name);
               item.write(f1);
@@ -61,7 +61,7 @@ public class UpdateProfilePic extends HttpServlet
               ps.setString(1, file_name);
               ps.setString(2, email);
               
-              int i=ps.executeUpdate();
+              int i = ps.executeUpdate();
               if(i>0)
               {
                     session.setAttribute("session_profilepic", file_name); 
