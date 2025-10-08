@@ -174,6 +174,7 @@
                                             year1=rs.getString("year");
                                             jobtitle1=rs.getString("job_title");
                                             description1=rs.getString("description");
+                                            
                              </jsp:scriptlet>
                                             
                             <div class="row" style="background-color: #ccffcc">
@@ -205,6 +206,7 @@
                                         {
                                               ee.printStackTrace();
                                         }
+
                                     }
                                  </jsp:scriptlet> 
                         </div>

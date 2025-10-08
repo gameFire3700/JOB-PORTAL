@@ -1,0 +1,132 @@
+html
+{
+   border: 0px;
+   margin: 0px;
+}
+.col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12
+{
+    padding: 10px 20px;
+}
+.header_bg
+{
+  font-family:"Times New Roman", Times, serif;
+  background: #003366;
+  z-index: 5 ;
+  border-radius: 2px;
+}
+.logo_text_design
+{
+    font-family:'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: bold; 
+    color: #1E90FF;
+}
+.hyperlink_design
+{
+    font-family:"Times New Roman", Times, serif;
+    text-decoration: none;
+}
+.hyperlink_design:hover
+{
+    text-decoration: underline;
+}
+.menubardiv
+{
+    background-color:#0056b3 ;
+    height: 50px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   border-radius: 2px;
+}
+#mynavbar ul li
+{
+    font-family:"Times New Roman", Times, serif;
+    list-style: none;
+    float: left;
+    margin-left: 0px;
+}
+#mynavbar ul li a
+{
+    text-decoration: none;
+    font-size: 21px;
+    padding: 0px 15px;
+    color: chartreuse;
+    margin-left: 0px;
+}
+#mynavbar ul li a:hover
+{
+    color : gold;  
+    display: block;
+}
+.gray
+{
+    background-color: gray;
+}
+.black
+{
+    background-color: black;
+}
+#footermanubar ul li a
+{
+    color: lightyellow;
+    text-decoration: none;
+}
+.first_search_button
+{
+  padding: 6px 30px;
+  width:   100px;
+  border-radius: 10px  
+}
+.textfeild_Design
+{
+    padding: 6px 50px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+.textarea_Design
+{
+    padding: 6px 50px;
+    width: 300px;
+    height: 100px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+.textfeild_Design:focus
+{
+    background-color: #ccffff;
+}
+.job_search_div
+{
+   font-family:"Times New Roman", Times, serif;
+   text-align: center; 
+   box-shadow: 0 1px 1px rgba(0,0,0,0.15), 0 2px 2px rgba(0,0,0,0.15), 0 4px 4px rgba(0,0,0,0.15), 0 8px 8px rgba(0,0,0,0.15);
+}
+.All_link_decoration ul li a
+{
+    list-style: none;
+}
+.job_Discription
+{
+    border: 1px solid gray;
+    margin-top: 10px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.15), 0 2px 2px rgba(0,0,0,0.15), 0 4px 4px rgba(0,0,0,0.15), 0 8px 8px rgba(0,0,0,0.15);
+}
+.reg_dev_design
+{
+    font-family:"Times New Roman", Times, serif;
+    background-color: #98DFE2;
+    box-shadow: rgb(114, 114, 114) 0px 0px 10px 5px inset; 
+}
+.reg_testfeild_design
+{
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 400px;
+    padding:7px 10px; 
+}
+.reg_testfeild_design:focus
+{
+    background-color: #33ffff;
+    box-shadow: 0 0 5px rgba(81,203,238,1);
+}
+

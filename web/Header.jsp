@@ -21,7 +21,7 @@
                     <div class="col-md-9">
                         <a href="index.jsp" style="text-decoration: none;">
                             <img src="images/naukri4U.jpg" height="50" style= "border-radius: 20px;"/>
-                          <span class="logo_text_design">Job Portal</span>
+                            <span class="logo_text_design">Job Portal</span>
                         </a>
                     </div>
                     <div class="col-md-3" style="font-size:20px;">
